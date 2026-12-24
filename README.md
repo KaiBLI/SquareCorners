@@ -1,10 +1,6 @@
 # Square Corners
 
-A Mac OS 8/9 extension that stops the system rounding the corners of the screen.
-
-**Version 1.1.** In use on Mac OS 9, 1.0 squared the corners after
-startup, but lost them on a resolution switch. 1.1 fixes that in an emulated
-test; it has not yet run on Mac OS 9 itself.
+A Classic Mac OS extension which disables screen corner rounding. You might want this if you are using a LCD screen over VGA.
 
 ## Install
 1. Drag "Square Corners" onto the closed System Folder (it goes in Extensions).
@@ -27,8 +23,6 @@ Switch resolution, then run "Corner Probe". It is read-only and saves "Corner Pr
   sizes. All other calls are untouched.
 - A jGNEFilter clears the menu bar byte, redraws the bar, and repairs the desktop
   if anything gets past the patches.
-
-It does nothing in the Classic environment or before Mac OS 8.
 
 ## Build
 Needs Retro68 (68K target).
